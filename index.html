@@ -1,0 +1,122 @@
+HTML自動換行複製代碼
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>我的股息</title>
+
+    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="manifest" href="manifest.webmanifest">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header>
+            <h1>💰 我的股息</h1>
+            <p>ETF 股息管理</p>
+        </header>
+
+        <section class="summary summary-three">
+
+            <div class="card">
+                <p>本月確定收入</p>
+
+                <h2 id="currentConfirmedAmount">
+                    NT$ 0
+                </h2>
+
+                <small>
+                    已到除息日才計入
+                </small>
+            </div>
+
+            <div class="card">
+                <p id="nextMonthLabel">
+                    下個月預計收入
+                </p>
+
+                <h2 id="nextMonthAmount">
+                    NT$ 0
+                </h2>
+
+                <small id="nextMonthNote">
+                    載入中...
+                </small>
+            </div>
+
+            <div class="card">
+                <p>
+                    今年總股息
+                </p>
+
+                <h2 id="annualDividendAmount">
+                    NT$ 0
+                </h2>
+
+                <small id="annualNote">
+                    載入中...
+                </small>
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>
+                我的持股
+            </h2>
+
+            <div id="holdingsList"></div>
+
+            <button
+                id="addStockButton"
+                type="button"
+            >
+                ＋ 新增 ETF
+            </button>
+
+        </section>
+
+        <section>
+
+            <div class="section-heading">
+
+                <h2>
+                    近 12 個月現金流
+                </h2>
+
+                <small>
+                    當月在最上方｜NT$2,000 = 1 格｜NT$100,000 = 滿格
+                </small>
+
+            </div>
+
+            <div id="monthlyCashflow"></div>
+
+        </section>
+
+        <section>
+
+            <h2>
+                本月確定收入明細
+            </h2>
+
+            <div id="currentMonthDetail">
+                <p>正在載入...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="app.js?v=6"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+
+{
+    "name": "我的股息",
+    "short_name": "我的股息",
+    "description": "ETF 股息管理 App",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#f5f6f8",
+    "theme_color": "#222222",
+    "lang": "zh-Hant"
+}
